@@ -1,0 +1,118 @@
+:root{
+  --bg:#f6f8ff;
+  --card:#ffffff;
+  --text:#0f172a;
+  --muted:#5b6b87;
+  --primary:#2563eb;
+  --accent:#7c3aed;
+  --radius:18px;
+  --shadow:0 12px 28px rgba(2,6,23,.08);
+}
+
+*{box-sizing:border-box} 
+html,body{margin:0}
+body{
+  font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif;
+  color:var(--text); background:var(--bg); line-height:1.6;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+
+/* ===== HERO ===== */
+.hero{
+  background:
+    radial-gradient(900px 700px at 20% -10%, rgba(124,58,237,.35), transparent 60%),
+    radial-gradient(900px 700px at 120% 10%, rgba(37,99,235,.45), transparent 60%),
+    linear-gradient(125deg,#7c3aed 0%,#2563eb 100%);
+  color:#fff;
+}
+.hero-inner{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;
+  padding:72px 0 48px}
+.title{font-size:clamp(34px,5vw,56px);line-height:1.1;margin:0 0 6px;font-weight:800}
+.subtitle{opacity:.95;margin:8px 0 22px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:.6rem;border:0;border-radius:999px;
+  padding:.9rem 1.2rem;font-weight:700;cursor:pointer}
+.btn.primary{background:#fff;color:#111}
+.btn.ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.35)}
+
+/* =======avatar_container/image======== */
+.avatar{
+  width:260px;
+  aspect-ratio:1/1;
+  border-radius:50%;
+  margin:0 0 0 auto;
+  position:relative;
+  overflow:hidden;
+  box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+.avatar img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:50%;
+}
+
+
+/* ===== SECTIONS ===== */
+section{padding:48px 0}
+.section-title{font-size:28px;margin:0 0 16px}
+.grid{display:grid;gap:16px}
+.two{grid-template-columns:1fr 1fr}
+.three{grid-template-columns:repeat(3,1fr)}
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);
+  border:1px solid rgba(15,23,42,.08);padding:18px}
+.muted{color:var(--muted)}
+
+/* About left */
+.about p{margin:0 0 12px}
+
+/* Skills chips */
+.chips{display:flex;gap:10px;flex-wrap:wrap}
+.chip{background:#eef2ff;border:1px solid rgba(37,99,235,.25);
+  padding:.5rem .75rem;border-radius:12px;display:inline-flex;align-items:center;gap:.5rem}
+.chip.b{background:#e9f5ff;border-color:rgba(37,99,235,.25)}
+.chip.g{background:#eafaf2;border-color:rgba(16,185,129,.25)}
+.chip.j{background:#f2f5ff}
+
+/* Timeline */
+.timeline{position:relative;padding-left:26px}
+.timeline:before{content:"";position:absolute;left:10px;top:0;bottom:0;width:2px;
+  background:linear-gradient(var(--primary), transparent)}
+.tl{position:relative;margin:10px 0 18px}
+.tl:before{content:"";position:absolute;left:-18px;top:6px;width:10px;height:10px;border-radius:50%;
+  background:var(--primary)}
+
+/* Projects */
+.thumb{min-height:140px;height:auto;border-radius:14px;background:
+    linear-gradient(135deg, rgba(96,165,250,.35), rgba(124,58,237,.35));padding: 12px;
+  display:flex;align-items:center;justify-content:center;font-weight:700;color:#1f2b4d}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.tag{font-size:.78rem;background:#eef3ff;border-radius:999px;padding:.25rem .55rem}
+
+/* Blog List */
+.blog-list{display:grid;gap:12px}
+.blog{display:flex;justify-content:space-between;align-items:center;
+  padding:14px;border-radius:14px;border:1px solid rgba(15,23,42,.08);background:#fff}
+.blog .arrow{font-weight:800;opacity:.5}
+
+/* Testimonials */
+.testi{display:flex;gap:12px;align-items:flex-start}
+
+/* Achievements small grid */
+.mini{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.mini .card{padding:14px}
+
+/* Contact */
+form{display:grid;gap:12px}
+input, textarea{width:100%;padding:12px 14px;border-radius:12px;border:1px solid rgba(15,23,42,.15);
+  background:#fff}
+textarea{min-height:110px}
+
+/* Footer */
+.footer{padding:26px 0;color:var(--muted)}
+
+/* Responsive */
+@media (max-width:980px){.hero-inner{grid-template-columns:1fr}.avatar{margin:0 auto}}
+@media (max-width:760px){.two{grid-template-columns:1fr}.three{grid-template-columns:1fr}}
